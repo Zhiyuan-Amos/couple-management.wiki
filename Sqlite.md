@@ -8,4 +8,4 @@
 
 1. The denormalized implementation (using JSON) teaches `Image` and `DoneIssue` to implement `IDone`. Apart from having better performance, the code is also simpler to read as there's lesser joins.
 
-1. For performance reasons, `Image` and `Task`, `DoneImage` and `DoneTask` are persisted in a denormalized manner (using JSON) as well.
+1. For performance reasons, `Image` and `Task`, `DoneImage` and `DoneTask` are persisted in a denormalized manner (using JSON) as well. Both `Task` & `DoneTask` overrides `Equals` and `GetHashCode` to determine if the values have been [modified](https://github.com/Zhiyuan-Amos/couple-management/blob/master/Client/Data/AppDbContext.cs#L48-L51).
