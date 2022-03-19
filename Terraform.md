@@ -8,9 +8,16 @@ Terraform allows for deployment of cloud resources to be done programmatically, 
 
 We are currently working towards the first point.
 
-## Pre-Terraform Work
+## Managing Terraform state file
+<explain what the state file is and that it is stored in Azure Storage>
 
-Terraform requires a storage to store the state file. <explain what the state file is and that it is stored in Azure Storage>
+The state file is used by Terraform to keep track of the cloud resources deployed by our Terraform configuration files. A Terraform backend will determine where the state file is stored. 
+
+By default, Terraform uses a local backend which stores the state file on the local disk where Terraform CLI is performed. This is fine if one developer is working on the project, however, there will be issues if multiple people are working on the project.
+
+Terraform's support for remote backend will allow us to store the state file remotely on a shared storage such as a Azure Storage Account. 
+- This allows the state file to be accessed between multiple developers to update the infrastructure if necessary. 
+- Terraform remote backend supports state locking, preventing race conditions, data loss from happening during the shared usage of the state file
 
 ## How Terraform Works
 
