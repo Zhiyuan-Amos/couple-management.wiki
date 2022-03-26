@@ -8,6 +8,18 @@ Terraform allows for deployment of cloud resources to be done programmatically, 
 
 We are currently working towards the first point.
 
+## Prerequisites
+
+### Understanding Service Principals
+A service principal is a representation of an application object in the Azure AD tenant. It serves as an identity used by application, services and automation tools to access to the resources on Azure Cloud. It defines who can access the application and what resources the application can access. 
+
+### Create a service principal
+Steps to create a service principal can be found here: https://docs.microsoft.com/en-us/azure/developer/terraform/get-started-windows-powershell?tabs=bash#create-a-service-principal
+
+- Make sure to copy the output from creating the credentials. These credentials are sensitive and should not be included into any source control. For this project, it is stored in Github Secrets
+
+- In the case where the service principal credentials are lost. [reset the service principal credentials here](https://docs.microsoft.com/en-us/cli/azure/create-an-azure-service-principal-azure-cli#6-reset-credentials)
+
 ## Managing Terraform state file
 <explain what the state file is and that it is stored in Azure Storage>
 
