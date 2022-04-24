@@ -46,3 +46,4 @@ Terraform's support for remote backend will allow us to store the state file rem
 1. How can we create a dependency chart such that the resources are being deployed in the correct order? Also, code has to be pushed in the correct order too.
 1. Is it possible to detect infrastructure drift?
 1. Should rollback be supported? Or are partial deployments safe, given that they are deployed in the correct order?
+1. How should we manage the terraform and providers version
