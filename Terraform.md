@@ -16,7 +16,7 @@ A service principal is a representation of an application object in the Azure AD
 ### Create a service principal
 Steps to create a service principal can be found here: https://docs.microsoft.com/en-us/azure/developer/terraform/get-started-windows-powershell?tabs=bash#create-a-service-principal
 
-- Make sure to copy the output from creating the credentials. These credentials are sensitive and should not be included into any source control. For this project, it is stored in Github Secrets
+- ~Make sure to copy the output from creating the credentials. These credentials are sensitive and should not be included into any source control. For this project, it is stored in Github Secrets~ Using OIDC, Client/Subscription/Tenant ID can be found on Azure Portal.
 
 - In the case where the service principal credentials are lost. [reset the service principal credentials here](https://docs.microsoft.com/en-us/cli/azure/create-an-azure-service-principal-azure-cli#6-reset-credentials)
 
